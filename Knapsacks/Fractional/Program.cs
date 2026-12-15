@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace FractionalFractionalKnapsackVisualizer
+namespace FractionalKnapsackVisualizer
 {
     internal static class Program
     {

@@ -1,15 +1,16 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using System.Windows;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
 
 namespace FractionalKnapsackVisualizer
 {
     public class VisualizerForm : Form
     {
-        private List<Item> _items;
-        private KnapsackContainer _knapsack;
-        private FractionalKnapsackSolver _solver;
+        private List<Item> _items = null!;
+        private KnapsackContainer _knapsack = null!;
+        private FractionalKnapsackSolver _solver = null!;
 
         private readonly Button _btnStep;
         private readonly Button _btnAutoPlay;
@@ -130,7 +131,7 @@ namespace FractionalKnapsackVisualizer
                 double w = _rng.Next(8, 32);
                 double v = _rng.Next(20, 150);
                 totalWeight += w;
-                _items.Add(new Item(i + 1, $"物品 {(char)('A' + i)}", w, v, Palette[i % Palette.Length]));
+                _items.Add(new Item(i + 1, $"Item {(char)('A' + i)}", w, v, Palette[i % Palette.Length]));
             }
 
             double cap = Math.Round(totalWeight * 0.55);
@@ -178,7 +179,7 @@ namespace FractionalKnapsackVisualizer
 
         private void UpdateUI()
         {
-            _lblStatus.Text = "  " + _solver.LastActionDescription;
+            _lblStatus.Text = "  " + _solver.LastAction;
             Invalidate();
         }
 
@@ -284,9 +285,10 @@ namespace FractionalKnapsackVisualizer
 
             // Frame
             var tankRect = new Rectangle(bounds.Left + 45, bounds.Top + 55, bounds.Width - 90, 360);
+            using (var tankBgBrush = new SolidBrush(Color.FromArgb(236, 240, 241)))
             using (var tankPen = new Pen(Color.FromArgb(52, 73, 94), 3f))
             {
-                g.FillRectangle(Color.FromArgb(236, 240, 241), tankRect);
+                g.FillRectangle(tankBgBrush, tankRect);
                 g.DrawRectangle(tankPen, tankRect);
             }
 
@@ -329,10 +331,11 @@ namespace FractionalKnapsackVisualizer
             using var bgBrush = new SolidBrush(Color.White);
             using var borderPen = new Pen(Color.FromArgb(220, 224, 230), 1.5f);
             using var headerFont = new Font("Microsoft YaHei UI", 10.5F, FontStyle.Bold);
+            using var titleBrush = new SolidBrush(Color.FromArgb(44, 62, 80));
 
             g.FillRectangle(bgBrush, bounds);
             g.DrawRectangle(borderPen, bounds);
-            g.DrawString(title, headerFont, Brushes.FromArgb(44, 62, 80), bounds.Left + 15, bounds.Top + 12);
+            g.DrawString(title, headerFont, titleBrush, bounds.Left + 15, bounds.Top + 12);
             g.DrawLine(borderPen, bounds.Left, bounds.Top + 38, bounds.Right, bounds.Top + 38);
         }
     }
