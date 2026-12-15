@@ -1,0 +1,14 @@
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.AssemblyInfoInputs.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.AssemblyInfo.cs
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.csproj.CoreCompileInputs.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\bin\Debug\net10.0-windows\FractionalKnapsackVisualizer.exe
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\bin\Debug\net10.0-windows\FractionalKnapsackVisualizer.deps.json
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\bin\Debug\net10.0-windows\FractionalKnapsackVisualizer.runtimeconfig.json
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\bin\Debug\net10.0-windows\FractionalKnapsackVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\bin\Debug\net10.0-windows\FractionalKnapsackVisualizer.pdb
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\refint\FractionalKnapsackVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.pdb
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\FractionalKnapsackVisualizer.genruntimeconfig.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\Knapsacks\Fractional\FractionalKnapsackVisualizer\obj\Debug\net10.0-windows\ref\FractionalKnapsackVisualizer.dll
