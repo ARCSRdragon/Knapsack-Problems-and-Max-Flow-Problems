@@ -5,6 +5,11 @@ using System.Windows.Forms;
 
 namespace ZeroOneKnapsackVisualizer
 {
+    /// <summary>
+    /// Knapsack Drawer Main GUI Window
+    /// GUI Visualizer based on Windows Form, refecence on external Internet sources.
+    /// https://zetcode.com/csharp/windowsforms/
+    /// </summary>
     public class VisualizerForm : Form
     {
         private List<Item> _items = null!;
@@ -32,6 +37,9 @@ namespace ZeroOneKnapsackVisualizer
             Color.FromArgb(241, 196, 15)   // Yellow
         };
 
+        /// <summary>
+        /// Initializes the main window, control bar, status bar, auto-play timer.
+        /// </summary>
         public VisualizerForm()
         {
             Text = "(0-1 Knapsack) - Dynamic Programming Status Visualizer";
@@ -92,6 +100,10 @@ namespace ZeroOneKnapsackVisualizer
             LoadDefaultScenario();
         }
 
+        /// <summary>
+        /// Creates a styled flat button with consistent dimensions, font, and colors for the top control bar.
+        /// </summary>
+        /// <returns>A configured <see cref="Button"/> instance.</returns>
         private Button CreateStyledButton(string text, Color backColor, int left)
         {
             return new Button
@@ -109,6 +121,10 @@ namespace ZeroOneKnapsackVisualizer
             };
         }
 
+        /// <summary>
+        /// Loads the default Item List, initializes the Knapsack solver, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void LoadDefaultScenario()
         {
             _items = new List<Item>
@@ -186,6 +202,10 @@ namespace ZeroOneKnapsackVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Updates the bottom status label with the latest solver message and triggers a window repaint.
+        /// </summary>
+        /// <returns>void</returns>
         private void UpdateUI()
         {
             _lblStatus.Text = "  " + _solver.LastActionDesc;
@@ -435,6 +455,10 @@ namespace ZeroOneKnapsackVisualizer
                 fontBold, Brushes.ForestGreen, bounds.Left + 26, statsY + 28);
         }
 
+        /// <summary>
+        /// Draws a white card container with a light border, header title, and horizontal divider line.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawCardBackground(Graphics g, Rectangle bounds, string title)
         {
             using var bgBrush = new SolidBrush(Color.White);
