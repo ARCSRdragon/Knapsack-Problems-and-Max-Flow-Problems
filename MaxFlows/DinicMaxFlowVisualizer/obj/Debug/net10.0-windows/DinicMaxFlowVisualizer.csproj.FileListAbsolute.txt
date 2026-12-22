@@ -1,0 +1,14 @@
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\bin\Debug\net10.0-windows\DinicMaxFlowVisualizer.exe
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\bin\Debug\net10.0-windows\DinicMaxFlowVisualizer.deps.json
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\bin\Debug\net10.0-windows\DinicMaxFlowVisualizer.runtimeconfig.json
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\bin\Debug\net10.0-windows\DinicMaxFlowVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\bin\Debug\net10.0-windows\DinicMaxFlowVisualizer.pdb
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.AssemblyInfoInputs.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.AssemblyInfo.cs
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.csproj.CoreCompileInputs.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\refint\DinicMaxFlowVisualizer.dll
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.pdb
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\DinicMaxFlowVisualizer.genruntimeconfig.cache
+C:\Users\21938\Desktop\Code\GitHub\Knapsack-Problems-and-Max-Flow-Problems\MaxFlows\DinicMaxFlowVisualizer\obj\Debug\net10.0-windows\ref\DinicMaxFlowVisualizer.dll

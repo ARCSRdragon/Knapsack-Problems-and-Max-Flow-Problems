@@ -113,3 +113,9 @@ Date: 12/22/2026
 
 Example is added as per requested in the email.
 
+Solver is completed as I go through the process of the algorithm and serval tries and errors.
+
+And I successfully fix the visualizer module, and the code is running as what I think it should be. Some example graph with 6 Nodes should load in now.
+
+# Documentation
+
