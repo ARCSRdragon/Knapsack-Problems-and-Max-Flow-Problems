@@ -160,7 +160,7 @@ namespace ZeroOneKnapsackVisualizer
             if (CurrentI == 0 || CurrentJ == 0)
             {
                 Phase = SolverPhase.Completed;
-                LastActionDescription = $"Backtracking Completed! 0-1 Knapsack Max Value: {_knapsack.CurrentValue}, Total Weight: {_knapsack.CurrentWeight}/{_knapsack.MaxCapacity}, Selected {_knapsack.PackedItems.Count} count Items.";
+                LastActionDesc = $"Backtracking Completed! 0-1 Knapsack Max Value: {_knapsack.CurrentValue}, Total Weight: {_knapsack.CurrentWeight}/{_knapsack.MaxCapacity}, Selected {_knapsack.PackedItems.Count} count Items.";
                 return false;
             }
 
@@ -168,12 +168,12 @@ namespace ZeroOneKnapsackVisualizer
             if (KeepTable[CurrentI, CurrentJ])
             {
                 _knapsack.TryAddItem(item);
-                LastActionDescription = $"Backtracking ({CurrentI},{CurrentJ}): Keep = True, Select [{item.Name}] (W:{item.Weight}, V:{item.Value}), moving to ({CurrentI - 1},{CurrentJ - item.Weight})";
+                LastActionDesc = $"Backtracking ({CurrentI},{CurrentJ}): Keep = True, Select [{item.Name}] (W:{item.Weight}, V:{item.Value}), moving to ({CurrentI - 1},{CurrentJ - item.Weight})";
                 CurrentJ -= item.Weight;
             }
             else
             {
-                LastActionDescription = $"Backtracking ({CurrentI},{CurrentJ}): Keep = False, Skip [{item.Name}], moving upward ({CurrentI - 1},{CurrentJ})";
+                LastActionDesc = $"Backtracking ({CurrentI},{CurrentJ}): Keep = False, Skip [{item.Name}], moving upward ({CurrentI - 1},{CurrentJ})";
             }
 
             CurrentI--;
@@ -181,7 +181,7 @@ namespace ZeroOneKnapsackVisualizer
             {
                 BacktrackPath.Add((CurrentI, CurrentJ));
                 Phase = SolverPhase.Completed;
-                LastActionDescription += $" | Solver successfully completed! Final Max Value: {_knapsack.CurrentValue}。";
+                LastActionDesc += $" | Solver successfully completed! Final Max Value: {_knapsack.CurrentValue}。";
             }
 
             return true;

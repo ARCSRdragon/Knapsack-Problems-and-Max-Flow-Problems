@@ -250,7 +250,7 @@ namespace ZeroOneKnapsackVisualizer
                 if (isSelected)
                 {
                     using var tagBrush = new SolidBrush(Color.FromArgb(39, 174, 96));
-                    g.DrawString("✔ Selected", badgeFont, tagBrush, card.Right - 48, card.Top + 9);
+                    g.DrawString("✔ Selected", badgeFont, tagBrush, card.Right - 88, card.Top + 9);
                 }
 
                 y += 72;

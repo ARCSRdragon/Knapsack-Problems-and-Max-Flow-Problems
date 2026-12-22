@@ -191,7 +191,7 @@ namespace ZeroOneKnapsackVisualizer
 
         private void UpdateUI()
         {
-            _lblStatus.Text = "  " + _solver.LastActionDescription;
+            _lblStatus.Text = "  " + _solver.LastActionDesc;
             Invalidate();
         }
 
@@ -205,7 +205,7 @@ namespace ZeroOneKnapsackVisualizer
             int panelHeight = Math.Max(480, ClientSize.Height - 145);
 
             DrawAllItemsPanel(g, new Rectangle(20, panelTop, 235, panelHeight));
-            DrawDpTablePanel(g, new Rectangle(270, panelTop, ClientSize.Width - 560, panelHeight));
+            DrawDPTablePanel(g, new Rectangle(270, panelTop, ClientSize.Width - 560, panelHeight));
             DrawKnapsackPanel(g, new Rectangle(ClientSize.Width - 275, panelTop, 255, panelHeight));
         }
 
@@ -250,14 +250,14 @@ namespace ZeroOneKnapsackVisualizer
                 if (isSelected)
                 {
                     using var tagBrush = new SolidBrush(Color.FromArgb(39, 174, 96));
-                    g.DrawString("✔ Selected", badgeFont, tagBrush, card.Right - 48, card.Top + 9);
+                    g.DrawString("✔ Selected", badgeFont, tagBrush, card.Right - 88, card.Top + 9);
                 }
 
                 y += 72;
             }
         }
 
-        private void DrawDpTablePanel(Graphics g, Rectangle bounds)
+        private void DrawDPTablePanel(Graphics g, Rectangle bounds)
         {
             string phaseTag = _solver.Phase switch
             {
@@ -365,7 +365,7 @@ namespace ZeroOneKnapsackVisualizer
 
                     if (computed)
                     {
-                        string valText = _solver.DpTable[i, j].ToString();
+                        string valText = _solver.DPTable[i, j].ToString();
                         Brush txtBrush = isInBacktrack ? Brushes.DarkRed : Brushes.Black;
                         g.DrawString(valText, cellFont, txtBrush, rect, sfCenter);
                     }
@@ -376,9 +376,9 @@ namespace ZeroOneKnapsackVisualizer
             int legendY = gridTop + rows * cellH + 18;
             if (legendY + 20 < bounds.Bottom)
             {
-                DrawLegendItem(g, bounds.Left + 20, legendY, Color.FromArgb(214, 234, 248), Color.FromArgb(41, 128, 185), "不选来源 dp[i-1][j]");
-                DrawLegendItem(g, bounds.Left + 175, legendY, Color.FromArgb(235, 222, 240), Color.FromArgb(142, 68, 173), "选入来源 dp[i-1][j-w]");
-                DrawLegendItem(g, bounds.Left + 345, legendY, Color.FromArgb(254, 243, 199), Color.FromArgb(217, 119, 6), "回溯最优路径");
+                DrawLegendItem(g, bounds.Left + 20, legendY, Color.FromArgb(214, 234, 248), Color.FromArgb(41, 128, 185), "Skip Path DP[i - 1][j]");
+                DrawLegendItem(g, bounds.Left + 175, legendY, Color.FromArgb(235, 222, 240), Color.FromArgb(142, 68, 173), "Selected Path DP[i - 1][j - w]");
+                DrawLegendItem(g, bounds.Left + 365, legendY, Color.FromArgb(254, 243, 199), Color.FromArgb(217, 119, 6), "Backtrack Path");
             }
         }
 
