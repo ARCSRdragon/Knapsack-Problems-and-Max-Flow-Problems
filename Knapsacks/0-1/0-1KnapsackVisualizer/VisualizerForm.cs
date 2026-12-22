@@ -378,7 +378,7 @@ namespace ZeroOneKnapsackVisualizer
             {
                 DrawLegendItem(g, bounds.Left + 20, legendY, Color.FromArgb(214, 234, 248), Color.FromArgb(41, 128, 185), "Skip Path DP[i - 1][j]");
                 DrawLegendItem(g, bounds.Left + 175, legendY, Color.FromArgb(235, 222, 240), Color.FromArgb(142, 68, 173), "Selected Path DP[i - 1][j - w]");
-                DrawLegendItem(g, bounds.Left + 345, legendY, Color.FromArgb(254, 243, 199), Color.FromArgb(217, 119, 6), "Backtrack Path");
+                DrawLegendItem(g, bounds.Left + 365, legendY, Color.FromArgb(254, 243, 199), Color.FromArgb(217, 119, 6), "Backtrack Path");
             }
         }
 
