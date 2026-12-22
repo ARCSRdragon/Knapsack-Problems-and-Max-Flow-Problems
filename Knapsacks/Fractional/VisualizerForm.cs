@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -6,6 +5,10 @@ using System.Windows.Forms;
 
 namespace FractionalKnapsackVisualizer
 {
+    /// <summary>
+    /// GUI Visualizer based on Windows Form, refecence on external Internet sources.
+    /// https://zetcode.com/csharp/windowsforms/
+    /// </summary>
     public class VisualizerForm : Form
     {
         private List<Item> _items = null!;
@@ -23,23 +26,24 @@ namespace FractionalKnapsackVisualizer
 
         private static readonly Color[] Palette =
         {
-            Color.FromArgb(52,      152,    219),
-            Color.FromArgb(46,      204,    113),
-            Color.FromArgb(155,     89,     182),
-            Color.FromArgb(230,     126,    34),
-            Color.FromArgb(231,     76,     60),
-            Color.FromArgb(26,      188,    156),
-            Color.FromArgb(241,     196,    15)
+            Color.FromArgb(52, 152, 219),  // Blue
+            Color.FromArgb(46, 204, 113),  // Green
+            Color.FromArgb(155, 89, 182),  // Purple
+            Color.FromArgb(230, 126, 34),  // Orange
+            Color.FromArgb(231, 76, 60),   // Red
+            Color.FromArgb(26, 188, 156),  // Cyan
+            Color.FromArgb(241, 196, 15)   // Yellow
         };
 
         public VisualizerForm()
         {
-            Text = "";
+            Text = "Fractional Knapsack Visualizer";
             Size = new Size(1280, 720);
             StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(245, 247, 250);
-            DoubleBuffered = true;
+            DoubleBuffered = true; // Anti Flashing, by the C# library reference.
 
+            // Initialize the top components.
             var topPanel = new Panel
             {
                 Dock = DockStyle.Top,
@@ -60,6 +64,7 @@ namespace FractionalKnapsackVisualizer
 
             topPanel.Controls.AddRange(new Control[] { _btnStep, _btnAutoPlay, _btnReset, _btnRandomize });
 
+            // Initialize the bottom components.
             _lblStatus = new Label
             {
                 Dock = DockStyle.Bottom,
@@ -84,6 +89,7 @@ namespace FractionalKnapsackVisualizer
                 UpdateUI();
             };
 
+            // Load default example
             LoadDefaultScenario();
         }
 

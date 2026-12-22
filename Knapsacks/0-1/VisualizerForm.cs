@@ -5,9 +5,6 @@ using System.Windows.Forms;
 
 namespace ZeroOneKnapsackVisualizer
 {
-    /// <summary>
-    /// 0-1 Knapsack Main GUI Window
-    /// </summary>
     public class VisualizerForm : Form
     {
         private List<Item> _items = null!;

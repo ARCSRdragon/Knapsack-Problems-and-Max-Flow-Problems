@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Net.ServerSentEvents;
 
 namespace FractionalKnapsackVisualizer
 {
@@ -12,7 +11,7 @@ namespace FractionalKnapsackVisualizer
         public double TakenValue { get; }
         public double Fraction => TakenWeight / SourceItem.Weight;
 
-        public PackedSlice(SseItem sourceItem, double takenWeight, double takenValue)
+        public PackedSlice(Item sourceItem, double takenWeight, double takenValue)
         {
             SourceItem = sourceItem;
             TakenWeight = takenWeight;
