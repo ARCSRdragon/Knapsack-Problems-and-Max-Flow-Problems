@@ -139,6 +139,7 @@ And in the bottom bar, it should show the last action of the steps in the algori
 
 For documentation of each program please see the respective module files.
 Here's an example of the `VisualizerForm.cs` from `MaxFlows`.
+(NOTE: Not the build files because those are older.)
 
 ```text
 /// <summary>

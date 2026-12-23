@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -9,6 +8,8 @@ namespace DinicMaxFlowVisualizer
 {
     /// <summary>
     /// Dinic Max-Flow / Min-Cut Main GUI Window
+    /// GUI Visualizer based on Windows Form, refecence on external Internet sources.
+    /// https://zetcode.com/csharp/windowsforms/
     /// </summary>
     public class VisualizerForm : Form
     {
@@ -25,6 +26,9 @@ namespace DinicMaxFlowVisualizer
 
         private readonly Random _rng = new Random();
 
+        /// <summary>
+        /// Initializes the main window, control bar, status bar, auto-play timer, and loads the default flow network.
+        /// </summary>
         public VisualizerForm()
         {
             Text = "Max-Flow / Min-Cut Visualizer";
@@ -85,6 +89,10 @@ namespace DinicMaxFlowVisualizer
             LoadDefaultScenario();
         }
 
+        /// <summary>
+        /// Creates a styled flat button with consistent dimensions, font, and colors for the top control bar.
+        /// </summary>
+        /// <returns>A configured <see cref="Button"/> instance.</returns>
         private Button CreateStyledButton(string text, Color backColor, int left)
         {
             return new Button
@@ -102,6 +110,10 @@ namespace DinicMaxFlowVisualizer
             };
         }
 
+        /// <summary>
+        /// Loads the default flow network, initializes the Dinic solver, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void LoadDefaultScenario()
         {
             _graph = FlowGraph.CreateDefaultGraph();
@@ -109,6 +121,10 @@ namespace DinicMaxFlowVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Stops auto-play, generates a random layered flow network, resets the solver, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void OnRandomizeClick(object? sender, EventArgs e)
         {
             StopAutoPlay();
@@ -117,6 +133,10 @@ namespace DinicMaxFlowVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Stops auto-play, advances Dinic's algorithm by one step, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void OnStepClick(object? sender, EventArgs e)
         {
             StopAutoPlay();
@@ -124,6 +144,10 @@ namespace DinicMaxFlowVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Stops auto-play, runs Dinic's algorithm to completion, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void OnFinishClick(object? sender, EventArgs e)
         {
             StopAutoPlay();
@@ -131,6 +155,10 @@ namespace DinicMaxFlowVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Toggles automatic step-by-step playback. Resets the solver first if the algorithm has already completed.
+        /// </summary>
+        /// <returns>void</returns>
         private void OnAutoPlayClick(object? sender, EventArgs e)
         {
             if (_autoTimer.Enabled)
@@ -146,6 +174,10 @@ namespace DinicMaxFlowVisualizer
             }
         }
 
+        /// <summary>
+        /// Stops the auto-play timer and restores the Auto button text and color.
+        /// </summary>
+        /// <returns>void</returns>
         private void StopAutoPlay()
         {
             _autoTimer.Stop();
@@ -153,6 +185,10 @@ namespace DinicMaxFlowVisualizer
             _btnAutoPlay.BackColor = Color.FromArgb(39, 174, 96);
         }
 
+        /// <summary>
+        /// Stops auto-play, resets the solver and graph flows to their initial state, and refreshes the UI.
+        /// </summary>
+        /// <returns>void</returns>
         private void OnResetClick(object? sender, EventArgs e)
         {
             StopAutoPlay();
@@ -160,12 +196,20 @@ namespace DinicMaxFlowVisualizer
             UpdateUI();
         }
 
+        /// <summary>
+        /// Updates the bottom status label with the latest solver message and triggers a window repaint.
+        /// </summary>
+        /// <returns>void</returns>
         private void UpdateUI()
         {
             _lblStatus.Text = "  " + _solver.LastActionDesc;
             Invalidate();
         }
 
+        /// <summary>
+        /// Enables anti-aliasing, computes responsive panel bounds, and draws all three UI panels.
+        /// </summary>
+        /// <returns>void</returns>
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
@@ -180,6 +224,10 @@ namespace DinicMaxFlowVisualizer
             DrawEdgeTablePanel(g, new Rectangle(ClientSize.Width - 275, panelTop, 255, panelHeight));
         }
 
+        /// <summary>
+        /// Draws the left panel showing the current iteration, phase, max flow, min-cut capacity, BFS queue, and node levels.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawStatusPanel(Graphics g, Rectangle bounds)
         {
             DrawCardBackground(g, bounds, "1. Dinic State & BFS Queue");
@@ -252,6 +300,10 @@ namespace DinicMaxFlowVisualizer
             }
         }
 
+        /// <summary>
+        /// Draws the center panel containing the flow network graph, node levels, edge states, and color legend.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawNetworkPanel(Graphics g, Rectangle bounds)
         {
             DrawCardBackground(g, bounds, "2. Flow Network (Level Graph & Residual Edges)");
@@ -373,6 +425,10 @@ namespace DinicMaxFlowVisualizer
             DrawLegendItem(g, bounds.Left + 385, legendY, Color.FromArgb(192, 57, 43), Color.FromArgb(192, 57, 43), "Min-Cut Edge");
         }
 
+        /// <summary>
+        /// Draws a single directed edge with an arrowhead and an offset flow/capacity label.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawDirectedEdge(Graphics g, PointF p1, PointF p2, float radius, string label, Color color, float width, DashStyle dash, bool isMinCut)
         {
             float dx = p2.X - p1.X;
@@ -411,6 +467,10 @@ namespace DinicMaxFlowVisualizer
             }
         }
 
+        /// <summary>
+        /// Draws the right panel listing every forward edge's flow, capacity, and current status.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawEdgeTablePanel(Graphics g, Rectangle bounds)
         {
             DrawCardBackground(g, bounds, "3. Edge Flow & Min-Cut");
@@ -448,6 +508,10 @@ namespace DinicMaxFlowVisualizer
             }
         }
 
+        /// <summary>
+        /// Draws a single color swatch and label entry for the graph legend.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawLegendItem(Graphics g, int x, int y, Color fill, Color border, string text)
         {
             using var brush = new SolidBrush(fill);
@@ -458,6 +522,10 @@ namespace DinicMaxFlowVisualizer
             g.DrawString(text, font, Brushes.DarkSlateGray, x + 22, y);
         }
 
+        /// <summary>
+        /// Draws a white card container with a light border, header title, and horizontal divider line.
+        /// </summary>
+        /// <returns>void</returns>
         private void DrawCardBackground(Graphics g, Rectangle bounds, string title)
         {
             using var bgBrush = new SolidBrush(Color.White);

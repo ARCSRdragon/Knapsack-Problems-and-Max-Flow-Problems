@@ -12,7 +12,7 @@ namespace DinicMaxFlowVisualizer
     }
 
     /// <summary>
-    /// Step-by-step Dinic Max-Flow / Min-Cut solver combining BFS level graphs and DFS blocking flows.
+    /// Dinic Max-Flow / Min-Cut solver combining BFS level graphs and DFS blocking flows.
     /// </summary>
     public class DinicSolver
     {
